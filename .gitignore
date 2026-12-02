@@ -1,0 +1,13 @@
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+out/
+preview/
+ref_audit/
+*.mp4
+*.mov
+*.wav
+*.mp3
+edit_envelopes.json

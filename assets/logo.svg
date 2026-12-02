@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- ~10% transparent safe margin around outer card -->
+  <rect x="12" y="12" width="104" height="104" rx="22" fill="#06080d" stroke="#61afef" stroke-width="3.5"/>
+  <!-- VS Code window top bar -->
+  <path d="M24 32 Q64 35 104 32 L104 44 Q64 47 24 44 Z" fill="#101521"/>
+  <circle cx="33" cy="38" r="2.8" fill="#ff5370"/>
+  <circle cx="42" cy="38" r="2.8" fill="#e5c07b"/>
+  <circle cx="51" cy="38" r="2.8" fill="#98c379"/>
+  <!-- Curved OLED Editor Body -->
+  <path d="M24 44 Q64 47 104 44 L104 92 Q64 89 24 92 Z" fill="#000000" stroke="#1d2638" stroke-width="1.5"/>
+  <!-- Vivid One Dark Pro syntax lyric bars -->
+  <rect x="32" y="53" width="20" height="5.5" rx="2.75" fill="#c678dd"/>
+  <rect x="56" y="53" width="34" height="5.5" rx="2.75" fill="#61afef"/>
+  <rect x="38" y="64" width="26" height="5.5" rx="2.75" fill="#e06c75"/>
+  <rect x="68" y="64" width="28" height="5.5" rx="2.75" fill="#e5c07b"/>
+  <rect x="38" y="75" width="38" height="5.5" rx="2.75" fill="#98c379"/>
+  <!-- Active typing caret -->
+  <rect x="80" y="73" width="3" height="10" rx="1" fill="#ffffff"/>
+  <!-- Audio beat bars at chin -->
+  <rect x="49" y="99" width="4" height="8" rx="2" fill="#61afef"/>
+  <rect x="57" y="95" width="4" height="12" rx="2" fill="#c678dd"/>
+  <rect x="65" y="97" width="4" height="10" rx="2" fill="#e5c07b"/>
+  <rect x="73" y="100" width="4" height="7" rx="2" fill="#ff5370"/>
+</svg>

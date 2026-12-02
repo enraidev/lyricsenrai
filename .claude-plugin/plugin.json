@@ -1,0 +1,12 @@
+{
+  "name": "lyricsenrai",
+  "version": "1.0.0",
+  "description": "LyricsEnrai — 3D Curved OLED Monitor VS Code kinetic coding lyric typography (1080x1920 @ 120fps + TikTok HD 60fps) and forensic reference video style cloner by Enrai. Invoke with /lyricsenrai.",
+  "author": {
+    "name": "Enrai (enraidev)",
+    "url": "https://github.com/enraidev"
+  },
+  "homepage": "https://enrai.web.id",
+  "repository": "https://github.com/enraidev/lyricsenrai",
+  "license": "MIT"
+}

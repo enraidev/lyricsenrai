@@ -1,0 +1,18 @@
+{
+  "name": "lyricsenrai",
+  "displayName": "LyricsEnrai — 3D VS Code Lyric Typography",
+  "version": "1.0.0",
+  "description": "Studio 3D Curved OLED Monitor VS Code kinetic coding lyric typography (1080x1920 @ 120fps + TikTok HD 60fps) and forensic reference video style cloner by Enrai. Invoke anytime with /lyricsenrai.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "Enrai (enraidev)",
+    "url": "https://github.com/enraidev"
+  },
+  "homepage": "https://enrai.web.id",
+  "repository": "https://github.com/enraidev/lyricsenrai",
+  "suggestedPrompts": [
+    "/lyricsenrai Buatkan video lirik coding 3D VS Code dari file lagu.mp3 dengan brand ENRAI",
+    "/lyricsenrai Bedah gaya video referensi ref.mp4 lalu buat ulang untuk lagu saya",
+    "/lyricsenrai Konversi hasil render 120fps ke TikTok HD 60fps anti-burik"
+  ]
+}
