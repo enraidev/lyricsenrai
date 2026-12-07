@@ -6,6 +6,14 @@
 
 An all-in-one plugin & skill by **Enrai (`enraidev`)** for **Google Antigravity**, **Claude Code**, **Cursor**, and **Codex** — invoke anytime with **`/lyricsenrai`** to build studio-grade **1080×1920 @ 120fps 3D Curved OLED Monitor VS Code Coding Lyric Videos** (plus crisp **TikTok HD 60fps** anti-blur masters) or forensically clone any reference video's exact look & camera grammar with zero AI slop and zero *jedag-jedug*.
 
+## Tutorial & Demo
+
+Watch the full tutorial and demo on YouTube:
+
+[![Tutorial Bikin Video Lirik Lagu 3D Gratis Pakai Antigravity](https://img.youtube.com/vi/HwTq25rbjhs/maxresdefault.jpg)](https://youtu.be/HwTq25rbjhs)
+
+> 🎬 **[Watch on YouTube: Tutorial Bikin Video Lirik Lagu 3D Gratis Pakai Antigravity](https://youtu.be/HwTq25rbjhs)**
+
 ---
 
 ## 1-Prompt Install via AI Chat (Antigravity & Claude Code)

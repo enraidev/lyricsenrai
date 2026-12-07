@@ -6,6 +6,14 @@
 
 Plugin & skill all-in-one karya **Enrai (`enraidev`)** untuk **Google Antigravity**, **Claude Code**, **Cursor**, dan **Codex** — cukup panggil **`/lyricsenrai`** untuk membuat video **VS Code 3D Kinetic Coding Typography 1080×1920 @ 120fps** (gaya monitor OLED melengkung *"About You"*, kamera 3D After Effects Graph Editor, anti-burik **TikTok HD 60fps**) **sekaligus** membedah & meniru persis gaya video referensi apa pun tanpa *AI slop* atau *jedag-jedug*.
 
+## Tutorial & Demo
+
+Tonton video tutorial dan demonya di YouTube:
+
+[![Tutorial Bikin Video Lirik Lagu 3D Gratis Pakai Antigravity](https://img.youtube.com/vi/HwTq25rbjhs/maxresdefault.jpg)](https://youtu.be/HwTq25rbjhs)
+
+> 🎬 **[Tonton di YouTube: Tutorial Bikin Video Lirik Lagu 3D Gratis Pakai Antigravity](https://youtu.be/HwTq25rbjhs)**
+
 ---
 
 ## Cara Pasang Paling Mudah (Cukup 1 Kalimat di Chat!)
